@@ -1,0 +1,9 @@
+{
+  "game": {
+    "id": "lusternia",
+    "title": "The Lusternia Map"
+  },
+  "map": {
+    "source": "Map/map"
+  }
+}
